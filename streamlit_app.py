@@ -1,6 +1,45 @@
 import streamlit as st
 
-st.title("🎈 My new app")
+st.set_page_config(page_title="자기소개서", page_icon="📄")
+
+st.title("📄 자기소개서")
+st.markdown(
+    "안녕하세요! 간단한 자기소개서 템플릿입니다. 아래 내용을 참고하여 자유롭게 수정해보세요."
+)
+
+st.subheader("1. 기본 소개")
 st.write(
-    "Let's start building! For help and inspiration, head over to [docs.streamlit.io](https://docs.streamlit.io/)."
+    "안녕하세요! 저는 청주교대에 다니고 있는 예비교사 김서연입니다. 만나서 반가워요!"
+)
+st.write(
+    "관심 분야: 아동 교육, 창의적 교수법, 교육심리학\n"
+    "취미: 독서, 여행, 그림 그리기"
+)
+
+st.subheader("2. 주요 경험")
+st.write(
+    "청주교육대학교에서 초등교육을 전공하며 심화전공은 실과교육입니다.\n"
+    "현재 학교 생활을 하며 초등교사가 되기 위한 기본 역량을 키워나가고 있습니다."
+)
+
+st.subheader("3. 강점 및 역량")
+st.write(
+    "- 빠르게 학습하고 새로운 도구를 습득하는 능력\n"
+    "- 변화에 유연하게 대응하며 목표를 달성하는 태도\n"
+    "- 협업과 긍정적인 커뮤니케이션"
+)
+
+st.subheader("4. 목표 및 비전")
+st.write(
+    "앞으로도 성장과 성과를 함께 만들며 지속적으로 발전하는 것이 목표입니다."
+)
+
+st.subheader("5. 연락처")
+st.write(
+    "- 이메일: [your.email@example.com]  \n"
+    "- 전화: [010-1234-5678]"
+)
+
+st.info(
+    "위 내용을 자유롭게 수정하여 나만의 자기소개서를 완성해보세요. 세부 항목은 필요에 따라 추가하거나 변경할 수 있습니다."
 )
